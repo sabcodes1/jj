@@ -1,6 +1,6 @@
 // Service worker: gjør appen tilgjengelig uten nett.
 // Bytt CACHE-navnet når filene endres, så gamle kopier ryddes bort.
-const CACHE = 'styrke-v6';
+const CACHE = 'styrke-v7';
 const NET_WAIT = 2500; // ms å vente på nettet før lagret kopi brukes
 const LOCAL = ['./', './index.html', './manifest.json', './icon-180.png', './icon-192.png', './icon-512.png'];
 const CDN = [

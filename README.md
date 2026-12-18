@@ -2,18 +2,27 @@
 
 Treningslogg som kjører rett i nettleseren (`index.html`, lagrer lokalt på enheten).
 
-## Program (fra oktober 2026)
+## Program (fra desember 2026)
 
-Bygget på Jeff Nippards prinsipper: få, harde sett, siste sett til failure (RIR 0) på trygge øvelser, og long-length partials (LLP) på utvalgte øvelser. Bein trenes én dag, overkroppen tre.
+Hver økt tar ca. 45–50 minutter. Appen viser anslått tid for hver økt («ca. 40 min»); legg til 5 min generell oppvarming.
 
-| Dag | Økt | Fokus |
+Tid spares med **supersett**: to øvelser som ikke sliter på de samme musklene tas rett etter hverandre (A1 → A2), og hvilen kommer etter paret. Oppvarmingen for begge øvelsene kommer først. Forskningen bak:
+
+- Supersett gir like mye muskelvekst og styrke som vanlige sett, på kortere tid (Zhang mfl. 2025, meta-analyse i Sports Medicine; Burke mfl. 2025: 36 % kortere økter).
+- Hvile over ca. 60 sek gir litt mer vekst enn kortere hvile (Singer mfl. 2024). I supersett får hver muskel både partnerens sett og hvilen.
+- Mer volum gir mer vekst, men gevinsten flater ut; per økt er det lite å hente over ca. 8 direkte sett per muskel (Pelland mfl. 2024, Remmert mfl. 2026).
+- Øvelser som strekker muskelen under belastning (overhead triceps, sittende leg curl, skrå curl, kabelsidehev) er valgt der det finnes, pluss LLP på siste sett.
+
+| Dag | Økt | Supersett |
 | --- | --- | --- |
-| Mandag | Overkropp A | Sideskuldre, triceps, øvre bryst + brystforankret roing |
-| Tirsdag | Bein | Vedlikehold: hack squat, RDL, leg curl, leg extension, leggløft, mage |
-| Torsdag | Overkropp B | Lats, øvre rygg, bakre delts, armer (supersett) |
-| Lørdag | Overkropp C | Tung benk, pull-ups, enarms roing, Y-hev, armer, bakre delts |
+| Mandag | Overkropp A | Skrå manualpress + brystforankret roing · kabel sidehev + enarms kabelnedtrekk · overhead triceps + kabelcurl · face pulls |
+| Tirsdag | Bein | Hack squat · RDL · sittende leg curl + leg extension · leggløft + kabel crunch |
+| Torsdag | Overkropp B | Nedtrekk + lean-in sidehev · kabelroing + pushdown · skrå curl + reverse crossover · sidehev-maskin + hengende beinhev |
+| Lørdag | Overkropp C | Benk (toppsett + 2 backoff) · pull-ups + reverse pec deck · enarms roing + Y-hev · Bayesian curl + katana triceps |
 
-Prioritet (harde sett per uke): sideskuldre 12, lats/øvre rygg 14, triceps 9, biceps 8, bakre delts 7. Vedlikehold: bryst 7 (vekt på skrå), mage 3, bein én dag.
+Prioritet (harde sett per uke): sideskuldre 15, lats/øvre rygg 17, triceps 9, biceps 9, bakre delts 7. Vedlikehold: bryst 6 (vekt på skrå), mage 5, bein én dag.
+
+Øvelser med samme navn som før fortsetter vekt og progresjon fra loggen. Uketelleren og blokka går videre som før.
 
 12-ukers blokk – appen teller ukene selv (4 økter = 1 uke):
 
